@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini AI Video Maker</title>
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#090d18;
+color:white;
+padding:20px;
+}
+.box{
+max-width:500px;
+margin:35px auto;
+background:#151d30;
+padding:22px;
+border-radius:18px;
+}
+h1{
+text-align:center;
+color:#55aaff;
+}
+textarea,select{
+width:100%;
+padding:13px;
+margin:12px 0;
+border-radius:10px;
+border:1px solid #44516b;
+background:#0b1220;
+color:white;
+box-sizing:border-box;
+}
+button{
+width:100%;
+padding:15px;
+background:#1677ff;
+color:white;
+border:0;
+border-radius:10px;
+font-size:17px;
+}
+p{text-align:center;color:#b5c3d8}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>🎬 Mini AI Video Maker</h1>
+<p>अपनी पसंद का AI वीडियो बनाएं</p>
+
+<h3>वीडियो का विषय लिखें</h3>
+<textarea id="prompt" rows="5" placeholder="जैसे: Indian Army Agniveer Training"></textarea>
+
+<h3>वीडियो की भाषा</h3>
+<select id="lang">
+<option>Hindi</option>
+<option>English</option>
+</select>
+
+<h3>वीडियो की लंबाई</h3>
+<select id="duration">
+<option>1 मिनट</option>
+<option>2 मिनट</option>
+<option>5 मिनट</option>
+<option>10 मिनट</option>
+<option>15 मिनट</option>
+</select>
+
+<button onclick="generate()">Generate Video 🚀</button>
+<p id="status">AI वीडियो जनरेटर जल्द जुड़ेगा।</p>
+</div>
+
+<script>
+function generate(){
+let prompt=document.getElementById("prompt").value;
+if(!prompt){
+alert("पहले वीडियो का विषय लिखें");
+return;
+}
+document.getElementById("status").innerText=
+"वीडियो बनाने के लिए AI सर्वर कनेक्ट करना बाकी है।";
+}
+</script>
+</body>
+  </html>
